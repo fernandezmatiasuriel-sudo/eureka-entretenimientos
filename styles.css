@@ -98,22 +98,21 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* Tema */
-:root { --bg:#FFFFFF; --ink:#111111; --muted:#55555F; --h1:#111111; --h2:#111111; --h3:#111111; --accent-text:#2D7FF9; --eyebrow:#E8453C;
- --display:"Lilita One",system-ui,sans-serif; --display-w:400; --display-ls:0; --h3-w:400; --sans:"Nunito",system-ui,sans-serif; --radius:20px; --line:#EEEEEE;
- --btn-bg:#111111; --btn-ink:#FFFFFF; --btn-shadow:5px 5px 0 #FFC21A; --ghost:#111111;
- --nav-bg:rgba(255,255,255,.92); --nav-link:#111111; --kicker-bg:#111111; --kicker-ink:#FFFFFF; --star:#FFC21A;
- --alt-bg:#F6F7FB; --card-bg:#FFFFFF; --card-line:#E7E7EE; --icon-bg:var(--c); --icon-ink:#FFFFFF;
- --step-bg:#FFFFFF; --step-line:#E7E7EE; --step-num:#111111; --step-h:#111111; --step-text:#55555F;
- --cta-bg:#111111; --cta-ink:#FFFFFF; --cta-muted:rgba(255,255,255,.72); --cta-btn-bg:#FFC21A; --cta-btn-ink:#111111; --cta-line:rgba(255,255,255,.3); }
-.h1 .accent { color: #111; background: linear-gradient(transparent 60%, #FFC21A 60%); }
+:root { --bg:#FFFFFF; --ink:#14213D; --muted:#4F5B73; --h1:#14213D; --h2:#14213D; --h3:#14213D; --accent-text:#E8890C; --eyebrow:#E8890C;
+ --display:"Lilita One",system-ui,sans-serif; --display-w:400; --display-ls:0; --h3-w:400; --sans:"Nunito",system-ui,sans-serif; --radius:20px; --line:#E5E5E5;
+ --btn-bg:#FCA311; --btn-ink:#14213D; --btn-shadow:0 6px 0 #C97F06; --ghost:#14213D;
+ --nav-bg:rgba(255,255,255,.92); --nav-link:#14213D; --kicker-bg:#14213D; --kicker-ink:#FCA311; --star:#FCA311;
+ --alt-bg:#F3F4F6; --card-bg:#FFFFFF; --card-line:#E5E5E5; --icon-bg:#14213D; --icon-ink:#FCA311;
+ --step-bg:#FFFFFF; --step-line:#E5E5E5; --step-num:#FCA311; --step-h:#14213D; --step-text:#4F5B73;
+ --cta-bg:#14213D; --cta-ink:#FFFFFF; --cta-muted:rgba(255,255,255,.72); --cta-btn-bg:#FCA311; --cta-btn-ink:#14213D; --cta-line:rgba(255,255,255,.3); --fab-bg:#FCA311; --fab-ink:#14213D; }
+.h1 .accent { color:#14213D; background: linear-gradient(transparent 62%, #FCA311 62%); }
 .logo { display:flex; align-items:center; gap:10px; }
 .logo .tiles { display:grid; grid-template-columns:repeat(3,10px); gap:3px; }
 .logo .tiles span { width:10px; height:10px; border-radius:2px; }
-.logo b { font-family:"Lilita One"; font-weight:400; font-size:28px; letter-spacing:.04em; color:#111; }
-.grid .card:nth-child(1){--c:#E8453C} .grid .card:nth-child(2){--c:#2D7FF9} .grid .card:nth-child(3){--c:#1DB954} .grid .card:nth-child(4){--c:#F28C28}
-.card { border-width:2px; box-shadow: 6px 6px 0 var(--c); }
-.step { border-width:2px; } .step:nth-child(1) .step__num{color:#E8453C} .step:nth-child(2) .step__num{color:#2D7FF9} .step:nth-child(3) .step__num{color:#1DB954}
-.e-visual { position:relative; aspect-ratio:1; border-radius:50%; background:#111; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:18px; box-shadow: 0 30px 60px -20px rgba(0,0,0,.4); }
+.logo b { font-family:"Lilita One"; font-weight:400; font-size:28px; letter-spacing:.04em; color:#14213D; }
+.card { border-width:1px; box-shadow: 0 1px 0 #E5E5E5, 0 14px 30px -18px rgba(20,33,61,.35); border-bottom:4px solid #FCA311; }
+.step { border-top:4px solid #14213D; }
+.e-visual { position:relative; aspect-ratio:1; border-radius:50%; background:#14213D; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:18px; box-shadow: 0 0 0 10px #FCA311, 0 40px 70px -24px rgba(20,33,61,.5); }
 .e-mosaic { display:grid; grid-template-columns:repeat(5, 1fr); gap:8px; width:58%; }
 .e-mosaic span { aspect-ratio:1; border-radius:8px; animation: pop 3s ease-in-out infinite; }
 .e-word { font-family:"Lilita One"; font-size:clamp(36px,7vw,54px); line-height:1; letter-spacing:.06em; color:#fff; }
